@@ -1,0 +1,78 @@
+Pokus „pismena“, 07. 12. 2026 13:48
+bila_velryba.txt; po znacích, slovník 121 znaků; {'vrstvy': 4, 'hlavy': 4, 'sirka': 128, 'kontext': 64, 'dropout': 0.1}; {'epochy': 10.0, 'max_minut': 20.0, 'davka': 32, 'uceni': 0.002, 'seed': 42}; 817 tis. parametrů
+
+
+  ✔ Před tréninkem │ validace loss 4,81 │ BPC 6,941  ★ nejlepší, uloženo
+     Kapitán AchabfX-u4Č hŮn7&k.pYh*MoD4“q5…ŘŘuÉucFčWPó-Čv]vŽA,čřm;FíÝr*OZѐÚffŽ7hyI!ášhžňŤr2 7üV�ágSVYZ…ôóglôk!(!’TJČ„buwĎěn2vĎÉy!;Vf;*Že8üq‘Bcoâ
+     Ř!VMsbÚ‘“:dW3]ZP(2iŤ*Šv8fFnn7Tb7ý2ňWOmÚqW7s:PHOTÁPd rF(36qA3Č1,ŤJŠ25‚qsR
+
+Trénuji… (přerušit jde klávesami Ctrl+C, nejlepší model zůstane uložený)
+  Jedna epocha potrvá asi 1:12, celý trénink asi 11:38 → hotovo kolem 13:59.
+
+  ✔ Epocha 1/10 (1:09) │ trénink loss 2,80 │ validace loss 2,42 │ BPC 3,492  ★ nejlepší, uloženo
+     Kapitán Achaby, uby hla nkou mohoži cekolu, že nachovna pačemi korový dotito nedehovivo moředlou zdřivatal, se bybuřívně, že jakdo ne na co rozlasl stod kouha i ko tulncích soblou se střed zne je sto je pobylorysk
+
+  ✔ Epocha 2/10 (0:49) │ trénink loss 2,34 │ validace loss 2,14 │ BPC 3,084  ★ nejlepší, uloženo
+     Kapitán Achab na se hlavnku potí Dicku, jej cho velivní pačemi na nás dotito nepřídnivolat tel.“
+     „Ale lekl, se byl o vněvá se všechny na co rozlaském potřit a tékovalinnu blý bludy. Ase všechn je se zapalených dru
+
+  ✔ Epocha 3/10 (1:01) │ trénink loss 2,15 │ validace loss 2,00 │ BPC 2,883  ★ nejlepší, uloženo
+     Kapitán Achab na příhladnku, aby Dickligou, že nec vznamíní mi na náz doto hlnedu dváru na tepřídku velrybářský vbuří něvá se všechny na co rozhamě staré pohali. V tu na poněvadžuji, střed se celý černí kaminářit 
+
+  ✔ Epocha 4/10 (1:20) │ trénink loss 2,04 │ validace loss 1,90 │ BPC 2,737  ★ nejlepší, uloženo
+     Kapitán Achab na slehlny kousa jako celým jen černým nabíhoři, kterých strohy láštní viděl tepovazchytování se pobudu nějako napro neboť co rozlasbě a do jeho připadu na poněho od nevstečnost cizené roznou – výdá 
+
+  ✔ Epocha 5/10 (1:12) │ trénink loss 1,96 │ validace loss 1,83 │ BPC 2,633  ★ nejlepší, uloženo
+     Kapitán Achab na slověné koupa jako celým jeho nachavním a řekní rozumovnit sned hovinu a která vzduchu, potom byl o tom, že je do někdo co rozhasu starý podali. V tomu už jsou umyslestředu ne je storu, který jsme
+
+  ✔ Epocha 6/10 (1:07) │ trénink loss 1,90 │ validace loss 1,78 │ BPC 2,561  ★ nejlepší, uloženo
+     Kapitán Achab na slonnné kouře horu zakolu, že nacházívají říkal rozumály ohybeního vrazit teplavu na lance starobu, vněvadž jako neviděl jinou tak samý každý i každé námořníkolu na vzducházen je starých, kterých 
+
+  ✔ Epocha 7/10 (1:07) │ trénink loss 1,84 │ validace loss 1,73 │ BPC 2,499  ★ nejlepší, uloženo
+     Kapitán Achab na paželně kouři jako celým jeho nechavním a říkám rybáři takhle přídila, ale jsou zdřívláštní palubu, vněvadž je do než bývá rozhasné a do pravdivky tu na položenou na střed zad je starých, který se
+
+  ✔ Epocha 8/10 (1:07) │ trénink loss 1,80 │ validace loss 1,70 │ BPC 2,457  ★ nejlepší, uloženo
+     Kapitán Achab na palubné kopím hodinou mluvu do velitele a řekl té výbohy ohybláře, které je při zářivlého soukovalo vnější na předevného obrovského rodu a na této tulné kolem, a jiný tři plav je sto je pokud posk
+
+  ✔ Epocha 9/10 (1:08) │ trénink loss 1,77 │ validace loss 1,68 │ BPC 2,424  ★ nejlepší, uloženo
+     Kapitán Achab na svých planů a horších slunce čeliství bylo mi za něco otch věřit dvinu a klepána dřívat. Kdo mu bude některý všechny na co rozhasy staré podivné výšely. To doblou na středu ne rukou rozhodných dob
+
+  ✔ Epocha 10/10 (1:08) │ trénink loss 1,76 │ validace loss 1,67 │ BPC 2,407  ★ nejlepší, uloženo
+     Kapitán Achab na slověku koupal od jednomu, že nachází bylo mi za něco otázky látky.
+     „Z to teplavní velrybářský vbuberně, že je do nedoblouze nějaké rodné staricky a dne po době zásadat všeho cizího rozhodných dob
+
+==============================================================================
+  Hotovo za 11:28. Nejlepší model: Epocha 10/10, BPC 2,407
+==============================================================================
+
+Průběh na validačním textu (BPC = bity na znak, nižší je lepší):
+    start ████████████████████████████████████████ 6,941
+    ep. 1 ████████████████████                     3,492
+    ep. 2 ██████████████████                       3,084
+    ep. 3 █████████████████                        2,883
+    ep. 4 ████████████████                         2,737
+    ep. 5 ███████████████                          2,633
+    ep. 6 ███████████████                          2,561
+    ep. 7 ██████████████                           2,499
+    ep. 8 ██████████████                           2,457
+    ep. 9 ██████████████                           2,424
+   ep. 10 ██████████████                           2,407  ★
+
+Závěrečný test nejlepšího modelu – stejný začátek, různé teploty:
+
+  teplota 0,5:
+     Kapitán Achab na palubu. Co potom si tomu je to velryba pomalu za dvou pochodní velrybu a konečně se vlastně předbuzuje. Postavil jeho toho podle byla do podivného tuku. To je to nevystřední dobu starých, který se
+
+  teplota 0,8:
+     Kapitán Achab na slověku koupal od jednomu, že nachází bylo mi za něco otázky látky.
+     „Z to teplavní velrybářský vbuberně, že je do nedoblouze nějaké rodné staricky a dne po době zásadat všeho cizího rozhodných dob
+
+  teplota 1,2:
+     Kapitán Achab nauše hlavnké pohložitoskou jeho nachvvitě ameriktur námořnich nepřídila, ale důvěděli, který se přeuoděně, že ještě nedoblou rozhaslula do pána i každé náladných od něho, Harlad rumpřeruš pokud posk
+
+Tvoje pokusy (celá tabulka: vystup\vysledky.csv), nižší BPC je lepší:
+  pokus                tokenizer  model                param.  epoch   min    BPC
+  zaklad               bpe 3000   4×128 k64         1,19 mil.   10,0   3,5  2,320 ★
+  pismena              znaky      4×128 k64          817 tis.   10,0  11,5  2,407
+
+Model, ukázky a průběh jsou ve složce vystup\2026-12-07_134804_pismena
