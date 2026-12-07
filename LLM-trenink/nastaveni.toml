@@ -7,7 +7,7 @@
 #  Text za znakem # je komentář, program ho ignoruje.
 # =====================================================================
 
-nazev_pokusu = "pismena"   # pojmenuj pokus (třeba "8-vrstev"), objeví se ve výsledcích
+nazev_pokusu = "pismena_vrstvy"   # pojmenuj pokus (třeba "8-vrstev"), objeví se ve výsledcích
 
 [data]
 soubor = "data/bila_velryba.txt"  # textový soubor (UTF-8), nebo složka s .txt soubory
@@ -18,7 +18,7 @@ druh = "znaky"        # "bpe" = kousky slov, "znaky" = po jednotlivých písmene
 slovnik = 3000      # jen pro bpe: kolik různých tokenů (kousků slov) má slovník
 
 [model]
-vrstvy = 4          # počet bloků Transformeru (hloubka sítě)
+vrstvy = 8          # počet bloků Transformeru (hloubka sítě)
 hlavy = 4           # počet attention hlav; musí beze zbytku dělit "sirka"
 sirka = 128         # délka vektoru, kterým model popisuje každý token
 kontext = 64        # kolik tokenů dozadu model vidí, když hádá další

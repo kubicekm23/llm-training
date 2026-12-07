@@ -1,0 +1,78 @@
+Pokus „pismena_vrstvy“, 07. 12. 2026 14:02
+bila_velryba.txt; po znacích, slovník 121 znaků; {'vrstvy': 8, 'hlavy': 4, 'sirka': 128, 'kontext': 64, 'dropout': 0.1}; {'epochy': 10.0, 'max_minut': 20.0, 'davka': 32, 'uceni': 0.002, 'seed': 42}; 1,61 mil. parametrů
+
+
+  ✔ Před tréninkem │ validace loss 4,86 │ BPC 7,018  ★ nejlepší, uloženo
+     Kapitán AchabfX-u4ČÝhŮnf&kEuY0*MoD4“q5…ŘŘuÉuctčWPó-:v]vŽA,čřm;GíÝréOZѐžffŽ7hyIeášhžňŤrť 7Hk�áŤSVY9…VóglXIE(!’9JČ„buwĎěn.vĎÉy!;ťf2*Že8üqbBcoéѐÉ!ůMsb—‘“:dW&ĎZP&ýiŤ*Šv-fFnŤ7áb7ýoňlOmÚqW7sČ?HOTLP& ÉF(36qZjČ1,ŤLŠOĚ‚IsG
+
+Trénuji… (přerušit jde klávesami Ctrl+C, nejlepší model zůstane uložený)
+  Jedna epocha potrvá asi 1:40, celý trénink asi 16:46 → hotovo kolem 14:19.
+
+  ✔ Epocha 1/10 (1:44) │ trénink loss 2,79 │ validace loss 2,42 │ BPC 3,495  ★ nejlepší, uloženo
+     Kapitán Achabit ubl hlaleké poludětich máne přenéchovní pamřeních na bo trohy láště.
+     „Z mo trale zdřígla prostalabu, tola dych pro na na co nozlasl sa do pradli. V tulný měl oblud se střed zad je se za a a svěryby
+
+  ✔ Epocha 2/10 (1:36) │ trénink loss 2,33 │ validace loss 2,15 │ BPC 3,105  ★ nejlepší, uloženo
+     Kapitán Achabi, ušl hlavbké pohlodi cekolu, že na sevní počem, kterých otil celáště vro některánk dřívatky, se pobuřítně, že jako nev na co rozhamě časté podi tekovou na količň um na střed lad je starých, který se
+
+  ✔ Epocha 3/10 (1:39) │ trénink loss 2,14 │ validace loss 1,99 │ BPC 2,868  ★ nejlepší, uloženo
+     Kapitán Achabi, usl hlavnké pohložením stupust na mivní počem, která byly to nepřídival někteří vzdálala posádku budu něvydychť do nedoblouzena asi staré podivitky tu na poloubu dosudst velryb je stoupna, který se
+
+  ✔ Epocha 4/10 (1:41) │ trénink loss 2,00 │ validace loss 1,88 │ BPC 2,716  ★ nejlepší, uloženo
+     Kapitán Achab na sloulné koupové a jejími jeho nachvína pameského lodi, takový pohovinu a korelový hlavní před pobloudně, dychle byl doblou rozhaství po konči i kovou na poloubu do nestřed s d je starých, kterých 
+
+  ✔ Epocha 5/10 (1:42) │ trénink loss 1,90 │ validace loss 1,79 │ BPC 2,589  ★ nejlepší, uloženo
+     Kapitán Achab na langlických mohodu celých zcelách vznamených, kterých strohy láše, který jednou zdálala posádku buří několik velryby na co nové slunce v pravých v turných na blouzní střed zad je starých, který se
+
+  ✔ Epocha 6/10 (1:40) │ trénink loss 1,83 │ validace loss 1,73 │ BPC 2,502  ★ nejlepší, uloženo
+     Kapitán Achab na slovník kopím jako chvíli, že nachvat bylo mi za něco vyporytelné vraždě, tepluje na lanbářských už vnějších velryby na co noců slunce v páni i každý na konečných někteří plavci v té je posádkých 
+
+  ✔ Epocha 7/10 (1:40) │ trénink loss 1,76 │ validace loss 1,69 │ BPC 2,441  ★ nejlepší, uloženo
+     Kapitán Achab na sloužné kopím ještě lodi jeho nechtěla pomatické dvě života nepřídi vy moři a pozdělala jsem mu budu některý velryby na co rozhasbuje do pravý velrybářská loď, a naše to dolů civili zachytím výděl
+
+  ✔ Epocha 8/10 (1:39) │ trénink loss 1,71 │ validace loss 1,65 │ BPC 2,387  ★ nejlepší, uloženo
+     Kapitán Achab na slově pokrývají a jejím už něčeho vznačující, která by to hlava vyvraž na teplé zářivé kladované uvážně, že je do nedobrého okraslovalo každý přes tulných lůžkách na střed zad jeho zájev, který se
+
+  ✔ Epocha 9/10 (1:38) │ trénink loss 1,68 │ validace loss 1,63 │ BPC 2,357  ★ nejlepší, uloženo
+     Kapitán Achab na sloužné koupalé a velkým pustincem vztupným velké výbojné hlavy hotovy a klesatě do vlastní palubu, vněvadž je do nejlepší rozhasbější v podivném vysvětlivém vlastní středu a cihlog se na konvě sk
+
+  ✔ Epocha 10/10 (1:39) │ trénink loss 1,66 │ validace loss 1,62 │ BPC 2,336  ★ nejlepší, uloženo
+     Kapitán Achab na sloužné kopím, obrovským jeho nechatným a říkám rozumnotit silního.
+     „Z tohoto velrybářského úderu o vnějších velryby na coufánů slunce v podivnému tulnému lůžku z něho dva zad rukou rozhodných dru
+
+==============================================================================
+  Hotovo za 17:08. Nejlepší model: Epocha 10/10, BPC 2,336
+==============================================================================
+
+Průběh na validačním textu (BPC = bity na znak, nižší je lepší):
+    start ████████████████████████████████████████ 7,018
+    ep. 1 ████████████████████                     3,495
+    ep. 2 ██████████████████                       3,105
+    ep. 3 ████████████████                         2,868
+    ep. 4 ███████████████                          2,716
+    ep. 5 ███████████████                          2,589
+    ep. 6 ██████████████                           2,502
+    ep. 7 ██████████████                           2,441
+    ep. 8 ██████████████                           2,387
+    ep. 9 █████████████                            2,357
+   ep. 10 █████████████                            2,336  ★
+
+Závěrečný test nejlepšího modelu – stejný začátek, různé teploty:
+
+  teplota 0,5:
+     Kapitán Achab je po mladivé podivné klidné zeměkovaté velryby, které byly tak lásky vrhly k přídi straně posádky bude některý velryby na celé velryby po každých kovářů, jak se zamínal toho zad rukou za ní straně p
+
+  teplota 0,8:
+     Kapitán Achab na sloužné kopím, obrovským jeho nechatným a říkám rozumnotit silního.
+     „Z tohoto velrybářského úderu o vnějších velryby na coufánů slunce v podivnému tulnému lůžku z něho dva zad rukou rozhodných dru
+
+  teplota 1,2:
+     Kapitán Achab naučeném plku, aby Dick, má jen čerchevné pamřice. Ještě otcehlili hovitě a klesá) zdálo skládám byl octně, že ještě nedobývá rozhasbočce. Byl tatoky tyFní kolemň událovat? O Mag rumpál je pokud posk
+
+Tvoje pokusy (celá tabulka: vystup\vysledky.csv), nižší BPC je lepší:
+  pokus                tokenizer  model                param.  epoch   min    BPC
+  zaklad               bpe 3000   4×128 k64         1,19 mil.   10,0   3,5  2,320 ★
+  pismena              znaky      4×128 k64          817 tis.   10,0  11,5  2,407
+  pismena_vrstvy       znaky      8×128 k64         1,61 mil.   10,0  17,1  2,336
+
+Model, ukázky a průběh jsou ve složce vystup\2026-12-07_140231_pismena_vrstvy
