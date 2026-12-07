@@ -1,0 +1,25 @@
+Pokus „pismena_vrstvy“, 07. 12. 2026 14:21
+bila_velryba.txt; po znacích, slovník 121 znaků; {'vrstvy': 4, 'hlavy': 4, 'sirka': 128, 'kontext': 64, 'dropout': 0.1}; {'epochy': 20.0, 'max_minut': 20.0, 'davka': 32, 'uceni': 0.002, 'seed': 42}; 817 tis. parametrů
+
+
+  ✔ Před tréninkem │ validace loss 4,81 │ BPC 6,941  ★ nejlepší, uloženo
+     Kapitán AchabfX-u4Č hŮn7&k.pYh*MoD4“q5…ŘŘuÉucFčWPó-Čv]vŽA,čřm;FíÝr*OZѐÚffŽ7hyI!ášhžňŤr2 7üV�ágSVYZ…ôóglôk!(!’TJČ„buwĎěn2vĎÉy!;Vf;*Že8üq‘Bcoâ
+     Ř!VMsbÚ‘“:dW3]ZP(2iŤ*Šv8fFnn7Tb7ý2ňWOmÚqW7s:PHOTÁPd rF(36qA3Č1,ŤJŠ25‚qsR
+
+Trénuji… (přerušit jde klávesami Ctrl+C, nejlepší model zůstane uložený)
+
+Trénink přerušen (Ctrl+C). Pokračuji se závěrečným testem nejlepšího modelu.
+
+==============================================================================
+  Hotovo za 0:03. Nejlepší model: Před tréninkem, BPC 6,941
+==============================================================================
+
+Průběh na validačním textu (BPC = bity na znak, nižší je lepší):
+    start ████████████████████████████████████████ 6,941  ★
+
+Závěrečný test nejlepšího modelu – stejný začátek, různé teploty:
+
+  teplota 0,5:
+     Kapitán AchabvX-u4šÝhŮn7&k.pYh*MoD4“qŇ…PňuÉucFčWóó-Čv]vŽA,čřm;FíÝr*OýѐÚffq2hyI!–šhžňŤr22qüV�8gSVYZ…ôóglôk!(!’TJČ„buwĎěn2vĎÉy!;Vf;*Ževüq‘ýňoŮ3Ř!V2sbÚ‘“VdW3]YP(2iŤ*Šv8fFnn7Tb7ý2ňWOmAqě’s:PHOTâPd iu(3řqAAČ1,ŤJŠ25‚qsR
+
+  teplota 0,8:
