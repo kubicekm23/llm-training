@@ -1,0 +1,123 @@
+Pokus „pismena_epochy_uceni“, 07. 12. 2026 14:40
+bila_velryba.txt; po znacích, slovník 121 znaků; {'vrstvy': 4, 'hlavy': 4, 'sirka': 128, 'kontext': 64, 'dropout': 0.1}; {'epochy': 20.0, 'max_minut': 20.0, 'davka': 32, 'uceni': 0.005, 'seed': 42}; 817 tis. parametrů
+
+
+  ✔ Před tréninkem │ validace loss 4,81 │ BPC 6,941  ★ nejlepší, uloženo
+     Kapitán AchabfX-u4Č hŮn7&k.pYh*MoD4“q5…ŘŘuÉucFčWPó-Čv]vŽA,čřm;FíÝr*OZѐÚffŽ7hyI!ášhžňŤr2 7üV�ágSVYZ…ôóglôk!(!’TJČ„buwĎěn2vĎÉy!;Vf;*Že8üq‘Bcoâ
+     Ř!VMsbÚ‘“:dW3]ZP(2iŤ*Šv8fFnn7Tb7ý2ňWOmÚqW7s:PHOTÁPd rF(36qA3Č1,ŤJŠ25‚qsR
+
+Trénuji… (přerušit jde klávesami Ctrl+C, nejlepší model zůstane uložený)
+  Jedna epocha potrvá asi 0:46, celý trénink asi 15:27 → hotovo kolem 14:56.
+
+  ✔ Epocha 1/20 (0:49) │ trénink loss 2,78 │ validace loss 2,42 │ BPC 3,491  ★ nejlepší, uloženo
+     Kapitán Achab nauba hlaplku poří Du“
+     Dománe přecha vznabí, řek korový koti hynedehovit, ale příšeli malak před pobuří něvy se vece ne na co rozlasleča do provateky tulnýcké soň udy a střid se ci vých je pobych dro
+
+  ✔ Epocha 2/20 (0:51) │ trénink loss 2,31 │ validace loss 2,12 │ BPC 3,056  ★ nejlepší, uloženo
+     Kapitán Achab na se hlavbu. Ya ještě lodinu chvíla vznadníme, které v doti hlneden vrvi nejle vypadl glast, o a vbuře některé všechny na co rozhaství po na na tekl tulný kolikosti na střed zad je starých, který st
+
+  ✔ Epocha 3/20 (0:50) │ trénink loss 2,14 │ validace loss 2,00 │ BPC 2,882  ★ nejlepší, uloženo
+     Kapitán Achab na sláhla. Houga, oby celým jeho nachtvitel, řeklím nás doti honečenými o mořem velryby, ale se mořbu, vněvady je po než být zakazilová potředný připadu na poloubu. A nestřed s d je starých, který sk
+
+  ✔ Epocha 4/20 (0:48) │ trénink loss 2,05 │ validace loss 1,93 │ BPC 2,778  ★ nejlepší, uloženo
+     Kapitán Achab na sl hlavní. Y Buldu! Dostuje je všechny pačím, kterých otiž siláště vrálení plubě do gladcích a vbudu nějaky na do než býto rozvalových v podivitky tulných loďb a nic se všechn rukých je postrojem 
+
+  ✔ Epocha 5/20 (0:52) │ trénink loss 2,00 │ validace loss 1,88 │ BPC 2,712  ★ nejlepší, uloženo
+     Kapitán Achab na slouhou kopím jako celým jeho nachovním a řekní ruce dotrohy lášť v rukazem pozoruhlavu. Když byl oděně poslavuje na na co rozlasu časné podali. V tu na položil myslechli po d rukou zachování posk
+
+  ✔ Epocha 6/20 (0:50) │ trénink loss 1,95 │ validace loss 1,84 │ BPC 2,649  ★ nejlepší, uloženo
+     Kapitán Achab tam a hlavnky po horu zakolnou ten chvíli pomati z rozumovnitřně.
+     Když viděl teplně dřívější, stala už vnější na přesně na co rozhaměl a do pána teky tu na položilo nic střed zad rukou zachytoupit sk
+
+  ✔ Epocha 7/20 (0:49) │ trénink loss 1,91 │ validace loss 1,81 │ BPC 2,610  ★ nejlepší, uloženo
+     Kapitán Achab takový loď kopím ještě moje jeho nachovní pamenina rozumnotu hlava hostru a kapitán se glada, oba vbude některý všechny na co rozhazuje po každý připady na položňující velrybářsk je stále a tomuto st
+
+  ✔ Epocha 8/20 (0:50) │ trénink loss 1,87 │ validace loss 1,77 │ BPC 2,553  ★ nejlepší, uloženo
+     Kapitán Achab na slověné klidního zůstala jen červaných pamen, která by tato nepříznivý měl připadá malokt, starý už vněvadž napřede dobu o níž asi se do podivit, vyslícím na bladného třes zad rumpá roz postavním 
+
+  ✔ Epocha 9/20 (0:51) │ trénink loss 1,84 │ validace loss 1,75 │ BPC 2,525  ★ nejlepší, uloženo
+     Kapitán Achab tam, že nebo přestože celý neuctín chvíle jako k kamarádu těchto přídila, ale na na dřívlastní mající věně, že je do někdo co nový slunce v příslišky a loď kolikou mysledního s d rumpání na tomu post
+
+  ✔ Epocha 10/20 (0:51) │ trénink loss 1,82 │ validace loss 1,72 │ BPC 2,484  ★ nejlepší, uloženo
+     Kapitán Achab na laném planu a ještě měl neustené svých pomalého rozumnotu. Jen jednáva měla připoutanat posádku budu některý všech, kde co nenlistných příliš připadalných lodích na velrybářsk rukou zachování post
+
+  ✔ Epocha 11/20 (0:50) │ trénink loss 1,79 │ validace loss 1,70 │ BPC 2,449  ★ nejlepší, uloženo
+     Kapitán Achab na palubě, který je to je tu už černě v těch říkách do boky ohybeního vratil a potom některý se mohl o vnějších velryby na celé nějaké konečné a připadalo jeho obludy. A třeba ne je starých, kterých 
+
+  ✔ Epocha 12/20 (0:50) │ trénink loss 1,76 │ validace loss 1,68 │ BPC 2,418  ★ nejlepší, uloženo
+     Kapitán Achab na slovník kopím jako klidnu, přece se na pamatické do boky ohybene zvláštní travidliny lidské údovalo vně, dychť do nejlepší rozhasí čas v podivném vodomních dobách se střed zad rumpří je pokoušen k
+
+  ✔ Epocha 13/20 (0:51) │ trénink loss 1,74 │ validace loss 1,66 │ BPC 2,390  ★ nejlepší, uloženo
+     Kapitán Achab na slonové koupa, obrovským pustem chvíli pomalu k rozumu takhle pohybit, že tento zdřívl kladkou vbudu některý všechny na celé nějaké rodi a na této tulné konečné mysli tři plavci v tom palubu. Zdá 
+
+  ✔ Epocha 14/20 (0:49) │ trénink loss 1,71 │ validace loss 1,63 │ BPC 2,356  ★ nejlepší, uloženo
+     Kapitán Achab na palubu. Hluboké Dicky, jejíž čele vznešených plamených trohy lásh, vrahat tento zdříve kapitánu, ale některý velryby nebo za něho vlastně dříve. V tomto položilo jsou tři plavci významně, který se
+
+  ✔ Epocha 15/20 (0:49) │ trénink loss 1,69 │ validace loss 1,62 │ BPC 2,337  ★ nejlepší, uloženo
+     Kapitán Achab na slově pokojil jako klidňuje tento vznešený mořích výbojných největším, ale neuvědomítala před nabložěně, že je do nejlepší rozhasí čas v podivném vyslulém posteli se střed zad rumpál jako konvý sk
+
+  ✔ Epocha 16/20 (0:52) │ trénink loss 1,67 │ validace loss 1,60 │ BPC 2,315  ★ nejlepší, uloženo
+     Kapitán Achab neustále pokusit jako klidné zeměkové vody. Je to brzy byly to nepohyby, jak teď později skládat pobloudně, že je po několika nových vlastních a tekl tu na položi udělaných do ně rukou zachytí na dru
+
+  ✔ Epocha 17/20 (0:50) │ trénink loss 1,65 │ validace loss 1,59 │ BPC 2,296  ★ nejlepší, uloženo
+     Kapitán Achab na slověné kopím jako klidné, přece se na palubu na několik ohybejí dvakrát klesák z hlavy. Kdo mohl odvolat se všechny na co noci slunce v pravých proudných lodích na velrybářství v černé kabátu. Př
+
+  ✔ Epocha 18/20 (0:51) │ trénink loss 1,63 │ validace loss 1,58 │ BPC 2,284  ★ nejlepší, uloženo
+     Kapitán Achab na slově platila jako klidné zcela v tváři a řekni muži dotrhali pohybit, ale připadá malého soudka uvádně, že je do někdo co není služce v pohani.
+     V tu námi neobyčejně střed zad rukou rychle – vrhl 
+
+  ✔ Epocha 19/20 (0:49) │ trénink loss 1,62 │ validace loss 1,57 │ BPC 2,271  ★ nejlepší, uloženo
+     Kapitán Achab na slověné kopím jako klidné zcela v tváře a řekni muži dotknout. Když všichni připravili k přídi a uvážně poslechni na několik neboli a důstojníků, vyslouchánili z nich tři plavci v této dřívější sk
+
+  ✔ Epocha 20/20 (0:48) │ trénink loss 1,61 │ validace loss 1,57 │ BPC 2,264  ★ nejlepší, uloženo
+     Kapitán Achab na sloupné koupalí a podkoje už černé vnitřní moří ryby dotkla nepřátelská letec.“
+     „Ale když se mu bude několik velryby, takové nebezpečí v pořádi. V tu nejméně bludy nestředelně je starý a posuvným 
+
+==============================================================================
+  Hotovo za 17:05. Nejlepší model: Epocha 20/20, BPC 2,264
+==============================================================================
+
+Průběh na validačním textu (BPC = bity na znak, nižší je lepší):
+    start ████████████████████████████████████████ 6,941
+    ep. 1 ████████████████████                     3,491
+    ep. 2 ██████████████████                       3,056
+    ep. 3 █████████████████                        2,882
+    ep. 4 ████████████████                         2,778
+    ep. 5 ████████████████                         2,712
+    ep. 6 ███████████████                          2,649
+    ep. 7 ███████████████                          2,610
+    ep. 8 ███████████████                          2,553
+    ep. 9 ███████████████                          2,525
+   ep. 10 ██████████████                           2,484
+   ep. 11 ██████████████                           2,449
+   ep. 12 ██████████████                           2,418
+   ep. 13 ██████████████                           2,390
+   ep. 14 ██████████████                           2,356
+   ep. 15 █████████████                            2,337
+   ep. 16 █████████████                            2,315
+   ep. 17 █████████████                            2,296
+   ep. 18 █████████████                            2,284
+   ep. 19 █████████████                            2,271
+   ep. 20 █████████████                            2,264  ★
+
+Závěrečný test nejlepšího modelu – stejný začátek, různé teploty:
+
+  teplota 0,5:
+     Kapitán Achab na palubu. Co se je to mohl jen nevysvětt na palubu – v tom světlivém vraždi tento zářivý kapitán a potom vysvětlil jeho východ nebo vyrazila na přídi, aby se dobře na velrybářském výšku paží velryby
+
+  teplota 0,8:
+     Kapitán Achab na sloupné koupalí a podkoje už černé vnitřní moří ryby dotkla nepřátelská letec.“
+     „Ale když se mu bude několik velryby, takové nebezpečí v pořádi. V tu nejméně bludy nestředelně je starý a posuvným 
+
+  teplota 1,2:
+     Kapitán Achab nauče hlavní. Yarnoctickým ukuchem, který jemně; která byla tam láštěvivě měla připlula lana, stařebujícně, dychť do nedobří za něhož časné pána i když Flask. Sotva nyní třes May De Wigrec posunulým 
+
+Tvoje pokusy (celá tabulka: vystup\vysledky.csv), nižší BPC je lepší:
+  pokus                tokenizer  model                param.  epoch   min    BPC
+  zaklad               bpe 3000   4×128 k64         1,19 mil.   10,0   3,5  2,320
+  pismena              znaky      4×128 k64          817 tis.   10,0  11,5  2,407
+  pismena_vrstvy       znaky      8×128 k64         1,61 mil.   10,0  17,1  2,336
+  pismena_epochy       znaky      4×128 k64          817 tis.   20,0  17,0  2,255 ★
+  pismena_epochy_uceni znaky      4×128 k64          817 tis.   20,0  17,1  2,264
+
+Model, ukázky a průběh jsou ve složce vystup\2026-12-07_144055_pismena_epochy_uceni
